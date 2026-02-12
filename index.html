@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Junvante</title>
+  <link rel="icon" type="image/png" href="image/favicon2.png" />
+  <link rel="shortcut icon" type="image/png" href="image/favicon2.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Floating soft hearts in the background -->
+  <div class="heart-bg" aria-hidden="true"></div>
+
+  <!-- Intro black screen with envelope -->
+  <div class="intro-screen" id="intro-screen">
+    <div class="intro-inner intro-click-target">
+      <img
+        src="image/loveletter.png"
+        alt="Love letter"
+        class="intro-letter-img"
+      />
+      <p class="intro-text">You received a love letter</p>
+      <p class="intro-subtext">CLICK ME!</p>
+    </div>
+  </div>
+
+  <!-- Main Valentine page, shown after opening the letter -->
+  <div class="main-screen" id="main-screen">
+    <div class="shell">
+      <main class="card" aria-label="Valentine message">
+      <div class="glow-orbit"></div>
+
+      <div class="card-inner">
+        <!-- Left: Text content -->
+        <section class="left">
+          <div class="badge">
+            <span class="badge-dot"></span>
+            <span>For my favorite girl</span>
+          </div>
+
+          <h1>
+            Hi <span class="highlight" id="her-name">Juni</span>,<br />
+            Will you be my Valentine?
+          </h1>
+
+          <p class="subtitle">
+            This little page is just for you. Whenever you open it, I want you to remember how loved, appreciated
+            and completely irreplaceable you are to me. 💗
+          </p>
+
+          <div class="details">
+            <div class="detail-pill">
+              <span class="key">From</span>
+              <span class="value" id="from-name">Me</span>
+            </div>
+            <div class="detail-pill">
+              <span class="key">To</span>
+              <span class="value" id="to-name">You</span>
+            </div>
+            <div class="detail-pill">
+              <span class="key">Status</span>
+              <span class="value">Heart officially stolen</span>
+            </div>
+          </div>
+
+          <div class="cta-row">
+            <button class="btn-main" id="btn-open-note" type="button">
+              <span>open love note</span>
+              <span class="heart">♥</span>
+            </button>
+
+            <button class="btn-ghost" id="btn-answer" type="button">
+              <span id="answer-label">Yes, of course 💕</span>
+            </button>
+          </div>
+
+          <section class="note" id="note">
+            <p>
+              <strong>Dear my love,</strong><br />
+              Happy Valentine’s Day 🤍
+              <br />
+              Even though we’re far apart, you’re always close to my heart naa. 🫶
+              <br /><br />
+              Thank you for loving me, especially during my self-centered moments. I know I’m not always easy, and I’m so grateful for your patience with me. 🥲 
+              <br /><br />
+              Thank you for spoiling me, caring for me, and making me feel so special every single day. I appreciate it more than I say. 🫂
+              <br /><br />
+              No matter the distance, I choose you... always.
+              <br /><br />
+              Love you. 🤍💜
+            </p>
+          </section>
+        </section>
+
+        <!-- Right: Polaroid style photo card -->
+        <aside class="right" aria-hidden="true">
+          <div class="polaroid">
+            <div class="tape tape-left"></div>
+            <div class="tape tape-right"></div>
+
+            <div class="polaroid-inner">
+              <div class="orbit-ring"></div>
+              <img
+                src="image/CouplePic2.png"
+                alt="Us together"
+                class="polaroid-photo"
+              />
+            </div>
+
+            <p class="polaroid-caption">
+              Our little universe, just for us.
+              <span class="date-tag" id="date-tag"></span>
+            </p>
+          </div>
+
+          <!-- Music player, visually attached under the polaroid -->
+          <div class="audio-player">
+            <audio id="bgm-audio" src="image/PhotographBGM.mp3"></audio>
+
+            <div class="audio-visualizer" id="audio-visualizer"></div>
+
+            <div class="audio-controls-row">
+              <button
+                class="audio-btn audio-btn-small"
+                id="btn-back-10"
+                type="button"
+                aria-label="Back 10 seconds"
+              >
+                <img src="image/10back.png" alt="Back 10 seconds" />
+              </button>
+
+              <button
+                class="audio-btn audio-btn-main"
+                id="btn-play-pause"
+                type="button"
+                aria-label="Play"
+              >
+              </button>
+
+              <button
+                class="audio-btn audio-btn-small"
+                id="btn-forward-10"
+                type="button"
+                aria-label="Forward 10 seconds"
+              >
+                <img src="image/10front.png" alt="Forward 10 seconds" />
+              </button>
+            </div>
+
+            <div class="audio-volume-wrap">
+              <input
+                id="volume-slider"
+                class="audio-volume"
+                type="range"
+                min="0"
+                max="1"
+                step="0.01"
+                value="0.15"
+                aria-label="Volume"
+              />
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
+
